@@ -1,0 +1,4 @@
+interface:
+  display_name: "长任务断点续跑"
+  short_description: "核对输入、参数、成品和验收记录，找出中断后真正需要继续的任务"
+  default_prompt: "请用 $resume-my-batch 检查当前批次，区分可跳过、待生成、需复核和受阻项，先保留已有文件。"
